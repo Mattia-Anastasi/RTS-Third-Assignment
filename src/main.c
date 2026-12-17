@@ -212,9 +212,9 @@ int main() {
                 printf("Tasks created\n");
                 
                 // create semaphores
-                sem1 = xSemaphoreCreateBinary();
+                sem1 = xSemaphoreCreateMutex();
                 xSemaphoreGive(sem1);
-                sem2 = xSemaphoreCreateBinary();
+                sem2 = xSemaphoreCreateMutex();
                 xSemaphoreGive(sem2);
                 // start the scheduler
                 printf("Scheduler started\n");
